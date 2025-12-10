@@ -1,0 +1,15 @@
+# Ignore everything
+*
+
+# Include .gitignore and p1 directory
+!.gitignore
+!p1/
+
+# Ignore everything in p1 except jupyter
+p1/*
+!p1/jupyter/
+
+# Now include files in jupyter (but exclude .pt files)
+p1/jupyter/*
+!p1/jupyter/*.ipynb
+!p1/jupyter/*.py
