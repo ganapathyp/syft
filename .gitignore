@@ -25,3 +25,6 @@ build/
 # Ignore everything in p1 except jupyter
 p1/*
 !p1/jupyter/
+p1/jupyter/*
+!p1/jupyter/*.ipynb
+!p1/jupyter/*.py
