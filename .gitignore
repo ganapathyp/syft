@@ -1,14 +1,27 @@
-# Ignore everything except p1/jupyter
-*
-!.gitignore
-!p1/
-p1/*
-!p1/jupyter/
-p1/jupyter/*
-!p1/jupyter/*.ipynb
-!p1/jupyter/*.py
-
 # Ignore model files
 *.pt
 *.pth
 *.pkl
+
+# Ignore other directories (but allow p1/jupyter)
+amc/
+c1/
+c2/
+demo*/
+glucose/
+mined_demo/
+
+# Ignore common artifacts
+*.pyc
+__pycache__/
+.DS_Store
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Ignore everything in p1 except jupyter
+p1/*
+!p1/jupyter/
