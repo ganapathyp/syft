@@ -1,0 +1,41 @@
+# Ignore binary/model files
+*.pt
+*.pth
+*.pkl
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Ignore virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Ignore Python cache
+__pycache__/
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Ignore IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Ignore logs
+*.log
